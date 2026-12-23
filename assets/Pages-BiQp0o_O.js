@@ -1,0 +1,1 @@
+import{WpList as e}from"./Posts-C0X22EFe.js";import{_n as t}from"./index-DYxXUk1x.js";var n=t();function r(){return n.jsx(e,{kind:`pages`,title:`Σελίδες`,newLabel:`Νέα σελίδα`})}export{r as default};
