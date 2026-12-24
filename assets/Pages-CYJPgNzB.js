@@ -1,0 +1,1 @@
+import{WpList as e}from"./Posts-CNNRwimS.js";import{Rn as t}from"./index-CHI9XJIX.js";var n=t();function r(){return n.jsx(e,{kind:`pages`,title:`Σελίδες`,newLabel:`Νέα σελίδα`})}export{r as default};
