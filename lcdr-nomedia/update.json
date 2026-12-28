@@ -1,6 +1,6 @@
 {
-  "apk_version": "1.0.0",
-  "apk_version_code": 1,
-  "apk_url": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-nomedia/LCDR-NOMEDIA-1.0.0.apk",
-  "changelog": "Πρώτη έκδοση LCDR .NOMEDIA"
+  "apk_version": "1.0.1",
+  "apk_version_code": 2,
+  "apk_url": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-nomedia/LCDR-NOMEDIA-1.0.1.apk",
+  "changelog": "1.0.1: Διαγραφή μόνο των .nomedia που δημιούργησε η εφαρμογή, δέντρο φακέλων και ένδειξη πού ξεκινά η απόκρυψη"
 }
