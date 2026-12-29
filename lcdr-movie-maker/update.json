@@ -1,6 +1,1 @@
-{
-  "versionName": "1.3.0",
-  "versionCode": 8,
-  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.3.0.apk",
-  "notes": "Effects, filters, LUT & Adjust Pro"
-}
+{"versionName": "1.4.0", "versionCode": 9, "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.4.0.apk", "notes": "Chroma key, PIP & stickers"}
