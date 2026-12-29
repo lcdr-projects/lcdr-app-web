@@ -1,6 +1,6 @@
 {
-  "versionName": "1.0.3",
-  "versionCode": 4,
-  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.0.3.apk",
-  "notes": "Hotfix: fixed video-load crash in the editor preview (CompositionPlayer TIME_UNSET duration) \u2014 every timeline item now carries an explicit duration and the editor validates before attaching the preview player"
+  "versionName": "1.0.4",
+  "versionCode": 5,
+  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.0.4.apk",
+  "notes": "\u0391\u03c5\u03c4\u03cc\u03bc\u03b1\u03c4\u03b7 \u03b5\u03b9\u03b4\u03bf\u03c0\u03bf\u03af\u03b7\u03c3\u03b7 \u03b5\u03bd\u03b7\u03bc\u03ad\u03c1\u03c9\u03c3\u03b7\u03c2 \u03ba\u03b1\u03c4\u03ac \u03c4\u03b7\u03bd \u03b5\u03ba\u03ba\u03af\u03bd\u03b7\u03c3\u03b7"
 }
