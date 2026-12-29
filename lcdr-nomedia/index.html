@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCDR .NOMEDIA — Λήψη</title>
+<meta name="description" content="Απόκρυψη φακέλων από τη συλλογή του Android, με ένα πάτημα.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body {
+    background:#14161A; color:#EDEEF0;
+    font-family:-apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height:1.55; padding:32px 16px 40px;
+  }
+  .wrap { max-width:560px; margin:0 auto; }
+  header { text-align:center; margin-bottom:28px; }
+  .icon { width:96px; height:96px; margin:0 auto 16px; display:block; }
+  h1 { font-size:30px; font-weight:800; letter-spacing:.5px; }
+  h1 .gold { color:#F0BB08; }
+  .subtitle { color:#8A8F9A; font-size:16px; margin-top:6px; }
+  .card {
+    background:#1E2127; border:1px solid #262A31; border-radius:16px;
+    padding:22px 20px; margin-bottom:16px;
+  }
+  .download { text-align:center; }
+  .btn {
+    display:block; background:#F0BB08; color:#14161A; text-decoration:none;
+    font-size:20px; font-weight:800; padding:16px 20px; border-radius:12px;
+  }
+  .btn:active { opacity:.85; }
+  .version { color:#8A8F9A; font-size:14px; margin-top:12px; }
+  .changelog { color:#EDEEF0; font-size:14px; margin-top:6px; }
+  h2 { font-size:18px; font-weight:700; margin-bottom:12px; }
+  ul, ol { list-style:none; }
+  li { padding:9px 0 9px 26px; position:relative; font-size:15px; border-bottom:1px solid #262A31; }
+  li:last-child { border-bottom:none; }
+  ul li::before {
+    content:""; position:absolute; left:2px; top:16px; width:9px; height:9px;
+    border-radius:50%; background:#F0BB08;
+  }
+  ol { counter-reset:step; }
+  ol li { counter-increment:step; }
+  ol li::before {
+    content:counter(step); position:absolute; left:0; top:8px;
+    width:19px; height:19px; border-radius:50%;
+    background:#262A31; color:#F0BB08; font-size:12px; font-weight:700;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .note { color:#8A8F9A; font-size:13.5px; margin-top:12px; }
+  footer { text-align:center; margin-top:26px; color:#8A8F9A; font-size:14px; }
+  footer a { color:#F0BB08; text-decoration:none; font-weight:600; }
+  .smallprint { text-align:center; color:#8A8F9A; font-size:13px; margin-top:8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg class="icon" viewBox="0 0 96 96" role="img" aria-label="LCDR .NOMEDIA">
+      <rect x="2" y="2" width="92" height="92" rx="20" fill="#F0BB08"/>
+      <path d="M18 32 a6 6 0 0 1 6-6 h14 l6 8 h28 a6 6 0 0 1 6 6 v30 a6 6 0 0 1-6 6 H24 a6 6 0 0 1-6-6 z" fill="#14161A"/>
+      <g fill="none" stroke="#F0BB08" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M30 55 c5-7 11-10 18-10 s13 3 18 10 c-5 7-11 10-18 10 s-13-3-18-10 z"/>
+        <line x1="33" y1="68" x2="63" y2="42"/>
+      </g>
+      <circle cx="48" cy="55" r="4.5" fill="#F0BB08"/>
+    </svg>
+    <h1>LCDR <span class="gold">.NOMEDIA</span></h1>
+    <p class="subtitle">Απόκρυψη φακέλων από τη συλλογή, με ένα πάτημα</p>
+  </header>
+
+  <div class="card download">
+    <a class="btn" id="dlBtn" href="LCDR-NOMEDIA-1.2.1.apk" download>ΛΗΨΗ APK</a>
+    <p class="version" id="versionLabel">Έκδοση 1.2.1</p>
+    <p class="changelog" id="changelogLine"></p>
+  </div>
+
+  <div class="card">
+    <h2>Τι κάνει</h2>
+    <ul>
+      <li>Κρύβει και εμφανίζει ξανά κάθε φάκελο με ένα απλό διακόπτη, μέσω αρχείου .nomedia.</li>
+      <li>Προβολή δέντρου με σήμανση «απόκρυψη ξεκινά εδώ», για να βλέπεις πού ξεκινά η απόκρυψη.</li>
+      <li>Δείχνει πότε ένας υποφάκελος είναι κρυφός επειδή τον κρύβει ο φάκελος από πάνω του.</li>
+      <li>Δεν διαγράφει ποτέ τα αρχεία σου — μόνο τα δικά της αρχεία .nomedia.</li>
+      <li>Δωρεάν για έως 5 φακέλους· με το Pro, χωρίς κανένα όριο.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Εγκατάσταση</h2>
+    <ol>
+      <li>Πάτα το κουμπί «ΛΗΨΗ APK» πιο πάνω.</li>
+      <li>Άνοιξε το αρχείο που κατέβηκε.</li>
+      <li>Αν ζητηθεί, επέτρεψε την εγκατάσταση από αυτόν τον browser.</li>
+    </ol>
+    <p class="note">Η εφαρμογή διανέμεται εκτός Play Store — το Android θα ζητήσει αυτή την άδεια μόνο την πρώτη φορά.</p>
+  </div>
+
+  <footer>
+    <a href="https://lcdr.gr">LCDR Services — lcdr.gr</a>
+    <p class="smallprint">Απαιτεί Android 7 ή νεότερο</p>
+  </footer>
+
+</div>
+<script>
+  fetch('./update.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      if (d.apk_url) document.getElementById('dlBtn').href = d.apk_url;
+      if (d.apk_version) {
+        var v = 'Έκδοση ' + d.apk_version;
+        if (d.apk_version_code) v += ' (build ' + d.apk_version_code + ')';
+        document.getElementById('versionLabel').textContent = v;
+      }
+      if (d.changelog) document.getElementById('changelogLine').textContent = d.changelog;
+    })
+    .catch(function () { /* fallback: static 1.2.1 link stays */ });
+</script>
+</body>
+</html>
