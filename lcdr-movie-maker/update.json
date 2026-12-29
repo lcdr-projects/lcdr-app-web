@@ -1,1 +1,6 @@
-{"versionName": "1.4.0", "versionCode": 9, "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.4.0.apk", "notes": "Chroma key, PIP & stickers"}
+{
+  "versionName": "1.5.0",
+  "versionCode": 10,
+  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.5.0.apk",
+  "notes": "Audio complete: ducking, voiceover, beats"
+}
