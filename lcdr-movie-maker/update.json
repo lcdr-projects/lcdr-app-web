@@ -1,1 +1,6 @@
-{"apkUrl":"https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.9.0.apk","notes":"Stabilization + templates","versionCode":14,"versionName":"1.9.0"}
+{
+  "versionName": "2.0.0",
+  "versionCode": 15,
+  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-2.0.0.apk",
+  "notes": "\u03a4\u03b5\u03bb\u03b9\u03ba\u03ae \u03ad\u03ba\u03b4\u03bf\u03c3\u03b7: beat-sync, GIF export + \u03bf\u03bb\u03b9\u03ba\u03cc\u03c2 \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf\u03c2"
+}
