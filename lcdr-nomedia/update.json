@@ -1,1 +1,1 @@
-{"apk_url":"https://lcdr-projects.github.io/lcdr-app-web/lcdr-nomedia/LCDR-NOMEDIA-1.3.5.apk","apk_version":"1.3.5","apk_version_code":13,"changelog":"1.3.5: Στη λεπτομέρεια φακέλου φαίνονται ΟΛΟΙ οι υποφάκελοι και οι διακόπτες τους δουλεύουν όπως παντού"}
+{"apk_url":"https://lcdr-projects.github.io/lcdr-app-web/lcdr-nomedia/LCDR-NOMEDIA-1.3.6.apk","apk_version":"1.3.6","apk_version_code":14,"changelog":"1.3.6: Αφαιρέθηκε οριστικά κάθε μηχανισμός διαγραφής από το MediaStore — η εφαρμογή σβήνει μόνο αρχεία .nomedia"}
