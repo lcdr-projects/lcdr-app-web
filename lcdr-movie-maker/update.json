@@ -1,0 +1,6 @@
+{
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.0.0.apk",
+  "notes": "First release: projects, timeline editing, preview, text, audio track, canvas, export with notifications, in-app updates."
+}
