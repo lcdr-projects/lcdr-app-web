@@ -1,6 +1,6 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 11,
-  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.6.0.apk",
-  "notes": "Auto captions (on-device) + SRT"
+  "versionName": "1.7.0",
+  "versionCode": 12,
+  "apkUrl": "https://lcdr-projects.github.io/lcdr-app-web/lcdr-movie-maker/LCDR-Movie-Maker-1.7.0.apk",
+  "notes": "TTS narration + text pack & fonts"
 }
